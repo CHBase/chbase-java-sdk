@@ -88,8 +88,8 @@ public class TypeManager {
 			{ "73822612-C15F-4B49-9E65-6AF369E55C65", "vitalsigns.VitalSigns" },
 			{ "b7925180-d69e-48fa-ae1d-cb3748ca170e", "weightgoal.WeightGoal" },
 			{ "3d34d87e-7fc1-4153-800f-f56592cb0d17", "weight.Weight" },
-			{ "B861CB93-9CD3-408A-9C65-E5F58E4E2C30", "referral.Referral" } };
-
+			{ "B861CB93-9CD3-408A-9C65-E5F58E4E2C30", "referral.Referral" },
+			{ "dac49d40-832c-4936-a531-9d55fd85ca4b", "servicerequest.ServiceRequest" } };
 	private static Map<String, Class> typeToClassMap = new HashMap<String, Class>();
 	private static Map<Class, String> classToTypeMap = new HashMap<Class, String>();
 
